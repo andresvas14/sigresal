@@ -1,0 +1,9 @@
+Options All -Indexes
+RewriteEngine On
+
+# Evita bucles si el archivo ya existe
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Tu regla estándar MVC
+RewriteRule ^(.+)$ index.php?views=$1 [QSA,L]

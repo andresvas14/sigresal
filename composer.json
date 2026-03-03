@@ -1,0 +1,14 @@
+{
+    "require": {
+        "phpoffice/phpspreadsheet": "^1.29.0"
+    },
+    "config": {
+        "platform": {
+            "php": "8.0.30"
+        },
+        "allow-plugins": true,
+        "audit": {
+            "block-insecure": false
+        }
+    }
+}
